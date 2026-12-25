@@ -1,0 +1,296 @@
+{
+ "home-mark": {
+  "cls": "home-mark",
+  "m": {
+   "src": "/still/home-mark-m.webp",
+   "w": 335,
+   "h": 392,
+   "l": 0.357,
+   "t": -3.271,
+   "pw": 119.643,
+   "ph": 116.569
+  },
+  "d": {
+   "src": "/still/home-mark-d.webp",
+   "w": 826,
+   "h": 949,
+   "l": -0.653,
+   "t": -3.241,
+   "pw": 120.719,
+   "ph": 115.476
+  }
+ },
+ "home-loose": {
+  "cls": "home-loose",
+  "m": {
+   "src": "/still/home-loose-m.webp",
+   "w": 730,
+   "h": 698,
+   "l": 1.397,
+   "t": 6.653,
+   "pw": 101.955,
+   "ph": 89.894
+  },
+  "d": {
+   "src": "/still/home-loose-d.webp",
+   "w": 986,
+   "h": 1011,
+   "l": -5.861,
+   "t": 0.471,
+   "pw": 107.495,
+   "ph": 105.801
+  }
+ },
+ "home-house": {
+  "cls": "home-house",
+  "m": {
+   "src": "/still/home-house-m.webp",
+   "w": 684,
+   "h": 575,
+   "l": 8.939,
+   "t": 3.072,
+   "pw": 95.531,
+   "ph": 94.514
+  },
+  "d": {
+   "src": "/still/home-house-d.webp",
+   "w": 888,
+   "h": 701,
+   "l": 8.124,
+   "t": 2.844,
+   "pw": 98.115,
+   "ph": 95.453
+  }
+ },
+ "home-block": {
+  "cls": "home-block",
+  "m": {
+   "src": "/still/home-block-m.webp",
+   "w": 502,
+   "h": 577,
+   "l": 25.419,
+   "t": 2.435,
+   "pw": 70.112,
+   "ph": 94.843
+  },
+  "d": {
+   "src": "/still/home-block-d.webp",
+   "w": 572,
+   "h": 705,
+   "l": 27.571,
+   "t": 1.754,
+   "pw": 63.2,
+   "ph": 95.998
+  }
+ },
+ "home-pile": {
+  "cls": "home-pile",
+  "m": {
+   "src": "/still/home-pile-m.webp",
+   "w": 677,
+   "h": 259,
+   "l": 3.212,
+   "t": 26.653,
+   "pw": 94.553,
+   "ph": 68.158
+  },
+  "d": {
+   "src": "/still/home-pile-d.webp",
+   "w": 795,
+   "h": 308,
+   "l": 3.607,
+   "t": 26.408,
+   "pw": 93.565,
+   "ph": 69.136
+  }
+ },
+ "home-temple": {
+  "cls": "home-temple",
+  "m": {
+   "src": "/still/home-temple-m.webp",
+   "w": 725,
+   "h": 554,
+   "l": 3.212,
+   "t": 5.203,
+   "pw": 101.257,
+   "ph": 91.062
+  },
+  "d": {
+   "src": "/still/home-temple-d.webp",
+   "w": 1197,
+   "h": 896,
+   "l": 6.579,
+   "t": 3.495,
+   "pw": 98.391,
+   "ph": 96.471
+  }
+ },
+ "home-rise": {
+  "cls": "home-rise",
+  "m": {
+   "src": "/still/home-rise-m.webp",
+   "w": 720,
+   "h": 450,
+   "l": 3.911,
+   "t": 12.436,
+   "pw": 100.559,
+   "ph": 73.968
+  },
+  "d": {
+   "src": "/still/home-rise-d.webp",
+   "w": 1085,
+   "h": 688,
+   "l": 3.537,
+   "t": 4.674,
+   "pw": 102.157,
+   "ph": 88.479
+  }
+ },
+ "home-map": {
+  "cls": "home-map",
+  "m": {
+   "src": "/still/home-map-m.webp",
+   "w": 780,
+   "h": 739,
+   "l": 0,
+   "t": 12.678,
+   "pw": 100,
+   "ph": 80.293
+  },
+  "d": {
+   "src": "/still/home-map-d.webp",
+   "w": 2062,
+   "h": 1040,
+   "l": 4.537,
+   "t": 7.364,
+   "pw": 95.463,
+   "ph": 92.593
+  }
+ },
+ "individuals-house": {
+  "cls": "individuals-house",
+  "m": {
+   "src": "/still/individuals-house-m.webp",
+   "w": 719,
+   "h": 664,
+   "l": 4.05,
+   "t": 3.843,
+   "pw": 100.419,
+   "ph": 96.74
+  },
+  "d": {
+   "src": "/still/individuals-house-d.webp",
+   "w": 1057,
+   "h": 919,
+   "l": 11.403,
+   "t": 3.098,
+   "pw": 91.226,
+   "ph": 97.167
+  }
+ },
+ "businesses-block": {
+  "cls": "businesses-block",
+  "d": {
+   "src": "/still/businesses-block-d.webp",
+   "w": 601,
+   "h": 737,
+   "l": 31.685,
+   "t": 2.992,
+   "pw": 51.87,
+   "ph": 96.29
+  },
+  "m": {
+   "src": "/still/businesses-block-m.webp",
+   "w": 569,
+   "h": 650,
+   "l": 22.626,
+   "t": 4.717,
+   "pw": 79.469,
+   "ph": 94.7
+  }
+ },
+ "legal-scales": {
+  "cls": "legal-scales",
+  "m": {
+   "src": "/still/legal-scales-m.webp",
+   "w": 713,
+   "h": 463,
+   "l": 4.888,
+   "t": 17.538,
+   "pw": 99.581,
+   "ph": 67.456
+  },
+  "d": {
+   "src": "/still/legal-scales-d.webp",
+   "w": 1161,
+   "h": 771,
+   "l": 5.017,
+   "t": 4.216,
+   "pw": 100.202,
+   "ph": 92.025
+  }
+ },
+ "programmes-rise": {
+  "cls": "programmes-rise",
+  "m": {
+   "src": "/still/programmes-rise-m.webp",
+   "w": 721,
+   "h": 435,
+   "l": 3.771,
+   "t": 21.034,
+   "pw": 100.698,
+   "ph": 63.376
+  },
+  "d": {
+   "src": "/still/programmes-rise-d.webp",
+   "w": 1177,
+   "h": 744,
+   "l": 3.636,
+   "t": 3.524,
+   "pw": 101.583,
+   "ph": 95.681
+  }
+ },
+ "about-years": {
+  "cls": "about-years",
+  "m": {
+   "src": "/still/about-years-m.webp",
+   "w": 725,
+   "h": 538,
+   "l": 3.212,
+   "t": 12.001,
+   "pw": 101.257,
+   "ph": 78.383
+  },
+  "d": {
+   "src": "/still/about-years-d.webp",
+   "w": 1097,
+   "h": 788,
+   "l": 6.829,
+   "t": 4.175,
+   "pw": 94.679,
+   "ph": 97.056
+  }
+ },
+ "about-mark": {
+  "cls": "about-mark",
+  "m": {
+   "src": "/still/about-mark-m.webp",
+   "w": 648,
+   "h": 713,
+   "l": 12.43,
+   "t": 1.31,
+   "pw": 90.503,
+   "ph": 104.853
+  },
+  "d": {
+   "src": "/still/about-mark-d.webp",
+   "w": 810,
+   "h": 896,
+   "l": 9.962,
+   "t": 2.062,
+   "pw": 95.33,
+   "ph": 103.704
+  }
+ }
+}
