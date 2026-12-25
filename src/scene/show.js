@@ -43,7 +43,7 @@ export async function start({ onReady, first }) {
           const hero = el.hasAttribute('data-hero'), k = hero ? r.h / 573 : Math.min(r.h / 640, r.w / 560);
           s.plane = WALL; list.push(...place(shapes.mark(170, 96), { x: r.x + (hero ? (238.5 * k) / 0.93 : r.w / 2), y: -(r.y + r.h / 2), scale: k, rx: 0.2, ry: -0.42, cy: 286, wall: 46 * k })); return;
         }
-        s.plane = floorPlane(SET[n][0]); const f = fit(shapes[n](), n === 'files' && W > 980 ? { x: r.x - r.w * 0.1, y: r.y - r.h * 0.12, w: r.w * 1.12, h: r.h * 1.24 } : n === 'pile' ? { ...r, y: r.y + r.h * 0.2, h: r.h * 0.8 } : r, SET[n]); list.push(...f.list); if (n === 'pile') s.foot = f.at;
+        s.plane = floorPlane(SET[n][0]); const f = fit(shapes[n](), n === 'files' && W > 980 ? { x: r.x - r.w * 0.1, y: r.y - r.h * 0.12, w: r.w * 1.12, h: r.h * 1.24 } : n === 'rise' && W > 980 ? { ...r, w: r.w * 0.93 } : n === 'pile' ? { ...r, y: r.y + r.h * 0.2, h: r.h * 0.8 } : r, SET[n]); list.push(...f.list); if (n === 'pile') s.foot = f.at;
       });
       return list;
     });
